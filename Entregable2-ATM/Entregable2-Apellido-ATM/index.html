@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cajero Automático</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="atm">
+    <h1>Banco Digital</h1>
+
+    <div id="login">
+        <input type="password" id="pin" placeholder="Ingrese PIN">
+        <button onclick="login()">Ingresar</button>
+        <p id="error"></p>
+    </div>
+
+    <div id="panel" class="hidden">
+        <h2>Bienvenido</h2>
+        <p>Saldo: $<span id="saldo"></span></p>
+
+        <input type="number" id="monto" placeholder="Monto">
+        <button onclick="depositar()">Depositar</button>
+        <button onclick="retirar()">Retirar</button>
+
+        <button onclick="logout()">Salir</button>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
